@@ -1,0 +1,6 @@
+timestamp,user,event_type,ip,status,process,hour,early_login,failed_login,suspicious_process,suspicious
+2026-03-01 02:30:00,admin,login,192.168.1.10,success,powershell.exe,2,True,False,True,True
+2026-03-01 02:32:00,admin,file_access,192.168.1.10,success,cmd.exe,2,False,False,True,True
+2026-03-01 09:00:00,admin,login,192.168.1.10,success,explorer.exe,9,False,False,False,False
+2026-03-01 09:05:00,user1,login,192.168.1.20,failed,explorer.exe,9,False,True,False,True
+2026-03-01 09:06:00,user1,login,192.168.1.20,failed,explorer.exe,9,False,True,False,True

@@ -1,0 +1,6 @@
+timestamp,user,event_type,ip,status,process,hour,early_login,failed_login,suspicious_process,suspicious,failed_login_num,early_login_num,suspicious_process_num,ai_anomaly,ai_suspicious,risk_score,risk_level,mitre_tactics,mitre_techniques
+2026-03-01 02:30:00,admin,login,192.168.1.10,success,powershell.exe,2,True,False,True,True,0,1,1,-1,True,6,High,"Initial Access, Execution, Various","Valid Accounts (T1078), Command-Line Interface (T1059), AI Anomaly Detected"
+2026-03-01 02:32:00,admin,file_access,192.168.1.10,success,cmd.exe,2,False,False,True,True,0,0,1,1,False,2,Low,Execution,Command-Line Interface (T1059)
+2026-03-01 09:00:00,admin,login,192.168.1.10,success,explorer.exe,9,False,False,False,False,0,0,0,1,False,0,Low,None,None
+2026-03-01 09:05:00,user1,login,192.168.1.20,failed,explorer.exe,9,False,True,False,True,1,0,0,1,False,2,Low,Credential Access,Brute Force (T1110)
+2026-03-01 09:06:00,user1,login,192.168.1.20,failed,explorer.exe,9,False,True,False,True,1,0,0,1,False,2,Low,Credential Access,Brute Force (T1110)
